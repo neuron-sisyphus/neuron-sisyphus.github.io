@@ -3,6 +3,21 @@
   "items": [
     {
       "source": "pubmed",
+      "pmid": "43102253",
+      "doi": "10.1002/mus.20955",
+      "title": "AL Amyloidosis Presenting as Peripheral Neuropathy: Clinical Clues, Diagnostic Pitfalls, and Lessons From Nerve Biopsy.",
+      "abstract": "Peripheral neuropathy is a frequent and disabling manifestation of immunoglobulin light-chain (AL) amyloidosis and may precede systemic involvement, resulting in diagnostic delay and irreversible nerve damage. We retrospectively analyzed patients with AL amyloid neuropathy evaluated at a University Hospital in Paris, France. Thirty-five patients were included. Peripheral neuropathy was the inaugural manifestation in 77% of patients, and 43% had no evidence of extra-neurological involvement at diagnosis (pure neuropathic AL amyloidosis, N-AL). Most patients with pure N-AL presented with a chronic axonal length-dependent polyneuropathy (80%), indicating that the neuropathic pattern itself was often nonspecific. Additional clinical and electrophysiological features, including weight loss, asymmetry, neuropathic pain, autonomic dysfunction, cranial neuropathy, bilateral carpal tunnel syndrome, and widespread axonal loss, prompted further investigation. IgM-AL accounted for 29% of cases and was particularly associated with pure N-AL. Serum free light-chain abnormalities were the only hematological clue in 20% of patients. Nerve biopsy contributed to the diagnosis in 51% of patients and represented the only diagnostic tissue in four patients, all with pure N-AL. Despite frequent hematological responses, neurological improvement remained limited, with partial improvement in 26% of treatment lines and no complete neurological response. AL amyloidosis should be considered in patients presenting with apparently isolated peripheral neuropathy, even when the presentation is a nonspecific chronic length-dependent axonal polyneuropathy. Additional clinical, biological, and electrophysiological features may further raise diagnostic suspicion. Serum free light-chain assessment and consideration of nerve biopsy in selected patients may help reduce diagnostic delay and facilitate earlier treatment.",
+      "journal": "European journal of neurology",
+      "year": "2026",
+      "published": "2026-Dec",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43102253/",
+      "summary_ja": "背景：免疫グロブリン軽鎖（AL）アミロイドーシスは末梢神経障害を引き起こし、全身症状に先行することが多いため診断遅延や不可逆的な神経障害を招く。  \n方法：パリの大学病院でALアミロイド神経障害患者35名を後ろ向きに解析した。  \n結果：77％が末梢神経障害を初発症状とし、43％は診断時に全身症状を伴わない純粋神経型（N-AL）であった。80％が慢性の軸索長依存性多発神経障害を呈し、神経症状単独では非特異的であった。体重減少や非対称性、神経痛、自律神経障害、頭蓋神経障害、両側手根管症候群などの追加所見が診断の手がかりとなった。IgM-ALは29％で純粋N-ALに多く、血清遊離軽鎖異常は20％で唯一の血液学的手がかりであった。神経生検は51％で診断に寄与し、4例の純粋N-ALでは唯一の診断組織であった。治療後も神経症状の完全改善はなく、部分改善は26％にとどまった。  \n結論：非特異的な慢性軸索性多発神経障害でもALアミロイドーシスを念頭に置くべきであり、臨床・生物学的・電気生理学的特徴の評価と血清遊離軽鎖検査、選択的な神経生検が診断遅延の軽減と早期治療に有用である。",
+      "summary_short_ja": "免疫グロブリン軽鎖（AL）アミロイドーシスは末梢神経障害を初発症状とすることが多く、診断遅延や不可逆的な神経障害を招く。パリ大学病院の35例解析で、77％が神経症状を初発とし、43％は他臓器障害を伴わない純粋神経型であった。症状は非特異的な長軸性多発神経障害が多いが、体重減少や自律神経障害などの追加所見が診断の手がかりとなる。血清遊離軽鎖検査や神経生検が診断に有用で、早期診断と治療開始に重要である。",
+      "disease": "neuropathy",
+      "section": "diagnosis"
+    },
+    {
+      "source": "pubmed",
       "pmid": "42900857",
       "doi": "10.1212/WNL.0000000000218699",
       "title": "Association Between Systemic Fluoroquinolones and Risk of Peripheral Neuropathy.",

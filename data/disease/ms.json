@@ -3,6 +3,21 @@
   "items": [
     {
       "source": "pubmed",
+      "pmid": "43104821",
+      "doi": "10.1002/jmri.25415",
+      "title": "Shear Wave Elastography of the Median Nerve in Chronic Inflammatory Demyelinating Polyneuropathy, Autoimmune Nodopathy, and Hereditary Transthyretin Amyloidosis Polyneuropathy: A Cross-Sectional Study.",
+      "abstract": "To evaluate median nerve stiffness in chronic inflammatory demyelinating polyneuropathy (CIDP), autoimmune nodopathy (AN), and hereditary transthyretin amyloidosis polyneuropathy (ATTR-PN). We enrolled 61 CIDP, 25 AN, 35 ATTR-PN patients, and 61 healthy controls. Shear wave elastography (SWE) of the median nerve was performed, and raw stiffness (kPa) was expressed as an age/sex-standardized dimensionless ratio (Elastic_Ratio). Cross-sectional area (CSA), nerve conduction studies (distal motor latency [DML], compound muscle action potential [CMAP], motor conduction velocity [MCV]), and clinical scales (Medical Research Council [MRC], Inflammatory Neuropathy Cause and Treatment [INCAT], Overall Neuropathy Limitations Scale [ONLS]) were assessed. CIDP/AN patients were categorized as worsening (MRC decline ≥ 2 or INCAT increase ≥ 1) or stable. After adjustment for age and sex, all disease groups had higher Elastic_Ratio than controls (all p < 0.01), with AN highest (median raw stiffness 22.3 kPa), followed by CIDP (19.70 kPa) and ATTR-PN (18.10 kPa) (AN vs. CIDP/ATTR-PN: p < 0.001; CIDP vs. ATTR-PN: p = 0.540). In CIDP and AN, worsening patients had higher Elastic_Ratio than stable patients (p = 0.004). Elastic_Ratio was not significantly correlated with CSA, DML, CMAP, MCV, or disability scores. Disease duration correlated with Elastic_Ratio only in AN (r = 0.514, p = 0.009). Longitudinal follow-up showed no difference in stiffness change between improved and non-improved patients (p = 0.432). Median nerve stiffness is elevated in all three neuropathies, most markedly in AN, and is cross-sectionally associated with clinical worsening but not with structural or electrophysiological measures. These exploratory findings suggest that SWE may capture a biomechanical dimension of nerve pathology; however, its role as a disease-activity biomarker remains unvalidated and requires confirmation in multi-operator longitudinal studies with formal reliability assessment.",
+      "journal": "European journal of neurology",
+      "year": "2026",
+      "published": "2026-Dec",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43104821/",
+      "summary_ja": "背景：慢性炎症性脱髄性多発ニューロパチー（CIDP）、自己免疫性ノードパチー（AN）、および遺伝性トランスサイレチンアミロイドーシスポリニューロパチー（ATTR-PN）における正中神経の硬さ評価は未解明であった。  \n方法：CIDP患者61名、AN患者25名、ATTR-PN患者35名、健常者61名を対象に、せん断波エラストグラフィー（SWE）で正中神経の硬さを測定し、年齢・性別標準化したElastic_Ratioとして解析。神経断面積（CSA）、神経伝導検査、臨床評価スケールも併用した。CIDP/AN患者は症状悪化群と安定群に分類。  \n結果：全疾患群で健常者よりElastic_Ratioが有意に高く、特にAN群が最も硬かった。CIDPおよびANの悪化群は安定群よりElastic_Ratioが高かったが、CSAや神経伝導速度、障害度とは相関しなかった。ANでは疾患期間とElastic_Ratioに相関が認められた。縦断的追跡では硬さの変化に改善群と非改善群で差はなかった。  \n結論：SWEによる正中神経硬さは3疾患で上昇し、特にANで顕著であった。硬さは臨床悪化と関連するが、構造的・電気生理学的指標とは無関係であり、SWEは神経病理の新たな生体力学的指標となる可能性がある。ただし、疾患活動性バイオマーカーとしての有用性は未確立であり、多施設・多検査者による信頼性検証が必要である。",
+      "summary_short_ja": "本研究はCIDP、AN、ATTR-PN患者の正中神経の硬さをせん断波エラストグラフィーで評価した。全疾患群で健常者より硬さが有意に高く、特にANで最も顕著であった。CIDPとANでは症状悪化群が安定群より硬さが高かったが、神経断面積や伝導速度などの他の指標とは関連しなかった。SWEは神経病変の生体力学的側面を捉える可能性があるが、疾患活動性のバイオマーカーとしての有用性は未確立であり、信頼性検証を含むさらなる縦断研究が必要である。",
+      "disease": "ms",
+      "section": "imaging"
+    },
+    {
+      "source": "pubmed",
       "pmid": "43008259",
       "doi": "10.1212/WNL.0000000000218756",
       "title": "Factors Associated With Rate of Multiple Sclerosis Onset in a Cohort With Prior Infectious Mononucleosis Identified in Administrative Data.",

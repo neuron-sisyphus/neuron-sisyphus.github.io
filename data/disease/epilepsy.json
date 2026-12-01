@@ -3,6 +3,21 @@
   "items": [
     {
       "source": "pubmed",
+      "pmid": "43102261",
+      "doi": "10.1016/j.neulet.2016.12.044",
+      "title": "Peri-Ictal Imaging Abnormalities in Status Epilepticus: A Systematic Review and Meta-Analysis.",
+      "abstract": "Although Magnetic Resonance Imaging (MRI) has traditionally been used for etiological assessment in status epilepticus (SE), its role has recently expanded. Peri-ictal neuroimaging abnormalities (PNA) are SE imaging correlates with substantial diagnostic and prognostic value. Nevertheless, their detection rates and temporal evolution remain uncharacterized. This systematic review and meta-analysis aimed to determine these aspects across available modalities. MEDLINE, Embase, and Scopus were systematically searched from inception to September 1, 2025, following PRISMA guidelines. Studies reporting PNA detected by MRI, computed tomography perfusion (CTP), positron emission tomography (PET), and single-photon emission computed tomography (SPECT) in adults with SE were included. Pooled proportions were estimated using random-effects generalized linear mixed models, with subgroup analyses and meta-regression assessing modality, sequence, and time effects. Forty-six studies met the inclusion criteria. SPECT showed the highest detection rate of PNA (85%; 95% CI 73%-92%), followed by CTP (73%), PET (67%), and MRI (50%). Among MRI sequences, arterial spin labeling (ASL) had the highest detection rate (75%), exceeding diffusion-weighted imaging (DWI) and fluid-attenuated inversion recovery (FLAIR) (31%), and was comparable to SPECT, CTP, and PET. ASL detection was highest within 24 h after SE onset and declined over time, whereas the detection rates of DWI and FLAIR remained stable during the peri-ictal window. PNA are increasingly recognized as a potential imaging biomarker in SE management. ASL showed the highest detection rate, especially when performed within 24 h. However, its role within multimodal SE MRI protocols warrants prospective validation. CRD420251180856.",
+      "journal": "European journal of neurology",
+      "year": "2026",
+      "published": "2026-Dec",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43102261/",
+      "summary_ja": "背景：てんかん重積状態（SE）の診断・予後評価において、MRIは従来の病因検索から役割が拡大し、発作周辺期の神経画像異常（PNA）が注目されているが、その検出率や時間的変化は明確でない。  \n方法：MEDLINE、Embase、Scopusを用い、成人SE患者のMRI、CT灌流（CTP）、PET、SPECTによるPNA検出を報告した46件の研究を対象にシステマティックレビューとメタ解析を実施。ランダム効果モデルで検出率を推定し、モダリティ、撮像シーケンス、時間経過の影響を解析。  \n結果：PNA検出率はSPECTが最も高く85％、次いでCTP73％、PET67％、MRI50％であった。MRI内では動脈スピンラベリング（ASL）が75％で最も高く、拡散強調画像（DWI）やFLAIR（31％）を大きく上回り、SPECTやCTP、PETと同等の検出率を示した。ASLの検出率は発作開始後24時間以内に最も高く、その後低下。一方、DWIとFLAIRは時間経過に伴い安定していた。  \n結論：PNAはSE管理における有望な画像バイオマーカーであり、特に発作後24時間以内のASLが高い検出率を示す。しかし、多モダリティMRIプロトコル内でのASLの役割は今後の前向き研究で検証が必要である。",
+      "summary_short_ja": "本研究は、てんかん重積状態（SE）における発作周辺期の画像異常（PNA）の検出率と時間的変化を、MRI、CT灌流、PET、SPECTの各モダリティで比較した。46研究をメタ解析し、SPECTが最も高い検出率（85%）を示し、MRI内では動脈スピンラベリング（ASL）が75%で最も有効であった。ASLは発作後24時間以内の検出率が高く、SE管理における有望な画像バイオマーカーとして期待されるが、今後の前向き検証が必要である。",
+      "disease": "epilepsy",
+      "section": "imaging"
+    },
+    {
+      "source": "pubmed",
       "pmid": "42970749",
       "doi": "10.1212/WNL.0000000000218687",
       "title": "Germline Genetic Variants and Epilepsy Surgery Response: Individual Participant Pooled Analysis of 272 Patients.",
