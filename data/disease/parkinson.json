@@ -3,6 +3,21 @@
   "items": [
     {
       "source": "pubmed",
+      "pmid": "43118379",
+      "doi": "10.1212/WNL.0000000000218781",
+      "title": "Diagnostic Accuracy of Clinical Phenotypes for Specific Neuropathologic Diagnosis in Patients With Atypical Parkinsonian Syndromes.",
+      "abstract": "Progressive supranuclear palsy (PSP), corticobasal degeneration (CBD), and multiple system atrophy (MSA) can be misdiagnosed in life, particularly in nonspecialist clinics. There have been very few prospective evaluations of diagnostic accuracy as compared with a postmortem gold standard. In this study, we aim to assess the diagnostic accuracy of atypical parkinsonism and identify the diagnostically most salient features. We studied participants from the PROSPECT-M-UK study who were diagnosed with atypical parkinsonism in life and subsequently had a postmortem examination. We assessed diagnostic accuracy and compared baseline demographics, clinical features, rating scales, and imaging biomarkers across primary pathologic groups. We used a decision tree-based machine learning algorithm (XGBoost) to predict PSP pathology as compared with other pathologies. One hundred participants had a primary pathologic diagnosis available. The mean age at baseline was 71.2 ± 7.9 years. Sixty-four percent of the cohort were male. Primary pathologic diagnoses were PSP (n = 58), CBD (n = 8), Alzheimer disease (AD) (n = 6), MSA (n = 19), Parkinson disease (PD) (n = 5), and other pathologies (n = 4). PSP had the highest positive predictive value (PPV) at final clinical diagnosis (83%, 95% CI 72%-91%). Diagnostic sensitivity was also highest in PSP (86%, 95% CI 75%-93%). Participants with pathologically confirmed PSP had an older age at onset and an older age at death compared with those with MSA (67.7 ± 6.0 vs 57.1 ± 9.9,  The accuracy of some atypical parkinsonisms remains low when considering final clinical diagnosis as compared with the pathologic diagnosis. Combining patient history data with clinical features and clinical research scales enables a robust model for predicting PSP pathology, whereby behavioral impairment is particularly emphasized. Our study is limited by small numbers and relatively few participants with PD. Future research should focus on using a multimodal approach in large cohorts for predicting the underlying pathology in atypical parkinsonism.",
+      "journal": "Neurology",
+      "year": "2026",
+      "published": "2026-Dec-22",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43118379/",
+      "summary_ja": "背景：進行性核上性麻痺（PSP）、皮質基底変性症（CBD）、多系統萎縮症（MSA）は、特に非専門クリニックで誤診されやすいが、死後病理診断との比較による前向き診断精度の評価は少ない。  \n方法：PROSPECT-M-UK研究の atypical parkinsonism 患者100名（PSP 58例、CBD 8例、MSA 19例など）を対象に、生前診断と死後病理診断の一致率を検証。臨床特徴、評価尺度、画像バイオマーカーを比較し、XGBoostによる機械学習でPSP病理の予測モデルを構築した。  \n結果：PSPの最終臨床診断の陽性的中率は83%、感度は86%で最も高かった。PSP患者はMSA患者より発症年齢および死亡年齢が高かった。行動障害がPSP予測に重要な特徴として示された。  \n結論：非典型パーキンソン症候群の診断精度は依然低く、臨床データと評価尺度の組み合わせによる機械学習モデルがPSP病理の予測に有効である。今後は大規模コホートで多面的アプローチによる病理予測研究が必要である。",
+      "summary_short_ja": "本研究は、進行性核上性麻痺（PSP）、皮質基底変性症（CBD）、多系統萎縮症（MSA）などの非典型的パーキンソン症候群の生前診断の正確性を、死後病理診断と比較して評価した。PSPは最も高い診断感度（86%）と陽性的中率（83%）を示し、発症年齢や死亡年齢もMSAより高かった。患者歴や臨床所見、評価尺度を組み合わせた機械学習モデルによりPSP病理の予測が可能であり、特に行動障害が重要な指標となる。今後は大規模コホートでの多角的解析が求められる。",
+      "disease": "parkinson",
+      "section": "diagnosis"
+    },
+    {
+      "source": "pubmed",
       "pmid": "42848371",
       "doi": "10.1016/j.heliyon.2024.e34355",
       "title": "Nicotinamide Riboside for Patients With Early-Stage Parkinson Disease: The NOPARK Randomized Clinical Trial.",

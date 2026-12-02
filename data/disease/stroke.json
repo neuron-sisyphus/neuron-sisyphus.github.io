@@ -3,21 +3,6 @@
   "items": [
     {
       "source": "pubmed",
-      "pmid": "43112527",
-      "doi": "10.1212/WNL.0000000000218812",
-      "title": "Cerebrovascular Disease and Risk Factors Among Transgender and Gender-Diverse Individuals.",
-      "abstract": "Transgender and gender-diverse (TGD) individuals face disproportionate negative health outcomes, but cerebrovascular disease risk in this population is unclear. We evaluated whether TGD individuals face greater risks of cerebrovascular disease and corresponding risk factors compared with cisgender individuals. Using 2010-2026 data, we 1:1 propensity score-matched TGD and cisgender individuals by age, sex assigned at birth, race, and ethnicity. Matched cohorts were compared using risk ratios (RRs) with 95% CIs; effect modification by gender-affirming hormone therapy (GAHT) was assessed. Compared with cisgender individuals, TGD individuals (n = 35,585 per cohort) had greater risks of any cerebrovascular disease (RR 1.28, 95% CI 1.15-1.42), as well as ischemic stroke (RR 1.40, 95% CI 1.18-1.65), hemorrhagic stroke (RR 1.42, 95% CI 1.06-1.89), TIA (RR 1.25, 95% CI 1.00-1.55), and carotid artery stenosis (RR 1.52, 95% CI 1.26-1.83). TGD individuals also had significantly greater risks of corresponding risk factors (including hypertension, dyslipidemia, tobacco and substance use, type II diabetes, overweight/obesity, and infections). No effect modification by GAHT was observed for any outcome (all  TGD individuals demonstrate greater risks of cerebrovascular disease and associated risk factors not explained by GAHT. Additional longitudinal studies are warranted to further assess these differential risks.",
-      "journal": "Neurology",
-      "year": "2026",
-      "published": "2026-Dec-22",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43112527/",
-      "summary_ja": "背景：トランスジェンダーおよびジェンダー多様（TGD）個人は健康面で不利な状況にあるが、脳血管疾患のリスクは明確でない。  \n方法：2010年から2026年のデータを用い、年齢、出生時の性別、人種、民族で1対1の傾向スコアマッチングを行い、TGD群（35,585名）とシスジェンダー群を比較。リスク比（RR）と95％信頼区間（CI）で脳血管疾患および関連リスク因子のリスクを評価し、性別適合ホルモン療法（GAHT）の影響修飾も検討した。  \n結果：TGD群はシスジェンダー群に比べ、脳血管疾患全般（RR 1.28）、虚血性脳卒中（RR 1.40）、出血性脳卒中（RR 1.42）、一過性脳虚血発作（TIA）（RR 1.25）、頸動脈狭窄（RR 1.52）で有意に高リスクであった。また、高血圧、脂質異常症、喫煙・薬物使用、2型糖尿病、肥満、感染症などのリスク因子も高かった。GAHTによる影響修飾は認められなかった。  \n結論：TGD個人はGAHTによらず脳血管疾患および関連リスク因子のリスクが高い。今後、これらのリスク差を詳細に評価するための縦断的研究が必要である。",
-      "summary_short_ja": "トランスジェンダー・ジェンダーダイバーシティ（TGD）個人は、シスジェンダー個人と比較して脳血管疾患（虚血性・出血性脳卒中、一過性脳虚血発作、頸動脈狭窄症）および高血圧、脂質異常症、喫煙、糖尿病、肥満などのリスク因子が有意に高い。これらのリスク増加は性別適合ホルモン療法（GAHT）によるものではなく、さらなる縦断研究が必要とされる。",
-      "disease": "stroke",
-      "section": "epidemiology"
-    },
-    {
-      "source": "pubmed",
       "pmid": "43099935",
       "doi": "10.1097/WCO.0000000000000396",
       "title": "The Clinical Connectome in EBRAINS 2.0.",
@@ -45,6 +30,21 @@
       "summary_short_ja": "ノルウェーのHUNT4調査（2017-2019）で、偏頭痛および緊張型頭痛（TTH）が心臓構造・機能に与える影響を検討した。2039名の解析で、TTHは左心室拡張末期容積の有意な減少と関連したが、偏頭痛では有意差がなかった。偏頭痛のうち前兆を伴う群では、僧帽弁早期流入速度がわずかに低下したが、心機能障害の証拠はなかった。TTHと心臓の微細変化の関連性が示唆され、さらなる研究が必要である。",
       "disease": "stroke",
       "section": "imaging"
+    },
+    {
+      "source": "pubmed",
+      "pmid": "43112527",
+      "doi": "10.1212/WNL.0000000000218812",
+      "title": "Cerebrovascular Disease and Risk Factors Among Transgender and Gender-Diverse Individuals.",
+      "abstract": "Transgender and gender-diverse (TGD) individuals face disproportionate negative health outcomes, but cerebrovascular disease risk in this population is unclear. We evaluated whether TGD individuals face greater risks of cerebrovascular disease and corresponding risk factors compared with cisgender individuals. Using 2010-2026 data, we 1:1 propensity score-matched TGD and cisgender individuals by age, sex assigned at birth, race, and ethnicity. Matched cohorts were compared using risk ratios (RRs) with 95% CIs; effect modification by gender-affirming hormone therapy (GAHT) was assessed. Compared with cisgender individuals, TGD individuals (n = 35,585 per cohort) had greater risks of any cerebrovascular disease (RR 1.28, 95% CI 1.15-1.42), as well as ischemic stroke (RR 1.40, 95% CI 1.18-1.65), hemorrhagic stroke (RR 1.42, 95% CI 1.06-1.89), TIA (RR 1.25, 95% CI 1.00-1.55), and carotid artery stenosis (RR 1.52, 95% CI 1.26-1.83). TGD individuals also had significantly greater risks of corresponding risk factors (including hypertension, dyslipidemia, tobacco and substance use, type II diabetes, overweight/obesity, and infections). No effect modification by GAHT was observed for any outcome (all  TGD individuals demonstrate greater risks of cerebrovascular disease and associated risk factors not explained by GAHT. Additional longitudinal studies are warranted to further assess these differential risks.",
+      "journal": "Neurology",
+      "year": "2026",
+      "published": "2026-Dec-22",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43112527/",
+      "summary_ja": "背景：トランスジェンダーおよびジェンダー多様（TGD）個人は健康面で不利な状況にあるが、脳血管疾患のリスクは明確でない。  \n方法：2010年から2026年のデータを用い、年齢、出生時の性別、人種、民族で1対1の傾向スコアマッチングを行い、TGD群（35,585名）とシスジェンダー群を比較。リスク比（RR）と95％信頼区間（CI）で脳血管疾患および関連リスク因子のリスクを評価し、性別適合ホルモン療法（GAHT）の影響修飾も検討した。  \n結果：TGD群はシスジェンダー群に比べ、脳血管疾患全般（RR 1.28）、虚血性脳卒中（RR 1.40）、出血性脳卒中（RR 1.42）、一過性脳虚血発作（TIA）（RR 1.25）、頸動脈狭窄（RR 1.52）で有意に高リスクであった。また、高血圧、脂質異常症、喫煙・薬物使用、2型糖尿病、肥満、感染症などのリスク因子も高かった。GAHTによる影響修飾は認められなかった。  \n結論：TGD個人はGAHTによらず脳血管疾患および関連リスク因子のリスクが高い。今後、これらのリスク差を詳細に評価するための縦断的研究が必要である。",
+      "summary_short_ja": "トランスジェンダー・ジェンダーダイバーシティ（TGD）個人は、シスジェンダー個人と比較して脳血管疾患（虚血性・出血性脳卒中、一過性脳虚血発作、頸動脈狭窄症）および高血圧、脂質異常症、喫煙、糖尿病、肥満などのリスク因子が有意に高い。これらのリスク増加は性別適合ホルモン療法（GAHT）によるものではなく、さらなる縦断研究が必要とされる。",
+      "disease": "stroke",
+      "section": "epidemiology"
     },
     {
       "source": "pubmed",
