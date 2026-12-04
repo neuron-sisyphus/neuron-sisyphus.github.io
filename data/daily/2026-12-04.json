@@ -1,35 +1,4 @@
 {
   "date": "2026-12-04",
-  "items": [
-    {
-      "source": "pubmed",
-      "pmid": "43125586",
-      "doi": "10.1212/WNL.0000000000218888",
-      "title": "Temporal Trends in the Incidence and Excess Risk of Dementia After Stroke.",
-      "abstract": "Stroke is associated with an increased risk of dementia, but despite improvements in stroke care, contemporary trends in post-stroke dementia have not been well characterized. In this population-based cohort study from Ontario, Canada, adults with first ischemic stroke or intracerebral hemorrhage between 2002 and 2020 were matched 1:1 to individuals without previous stroke or dementia. Dementia was identified using a validated algorithm. Temporal trends in 5-year dementia incidence and hazard ratios (HRs) comparing stroke and control populations were assessed. We included 153,415 individuals with stroke (mean age 69.3 [13.7] years and 45.1% female) and their matched controls. Dementia risk was higher after stroke than in controls, with time-varying HRs from 2.29 at 1-year follow-up to 1.37 at 5 years. Five-year dementia incidence declined across fiscal years from 4.04 to 3.17 per 100 person-years among stroke survivors (-21.5%,  Post-stroke dementia incidence has declined modestly over 2 decades. However, the excess risk associated with stroke has remained unchanged, highlighting a persistent need for dementia prevention strategies after stroke. Limitations include residual confounding and the potential of trends to be influenced by changes in diagnostic practices.",
-      "journal": "Neurology",
-      "year": "2027",
-      "published": "2027-Jan",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43125586/",
-      "summary_ja": "背景：脳卒中は認知症リスクの増加と関連するが、脳卒中治療の進歩にもかかわらず、近年の脳卒中後認知症の発生動向は十分に明らかにされていない。  \n方法：カナダ・オンタリオ州の人口ベースコホート研究で、2002～2020年に初回虚血性脳卒中または脳内出血を発症した成人153,415人と、脳卒中・認知症既往のない対照者を1対1でマッチング。認知症は検証済みアルゴリズムで同定し、5年間の認知症発症率と脳卒中群と対照群のハザード比（HR）の時間的推移を評価した。  \n結果：脳卒中後の認知症リスクは対照群より高く、1年後のHRは2.29、5年後でも1.37と有意に増加。5年認知症発症率は2002年度の4.04/100人年から2020年度の3.17/100人年へ約21.5%減少した。  \n結論：過去20年間で脳卒中後の認知症発症率はやや減少したが、脳卒中に伴う過剰リスクは変わらず、脳卒中後の認知症予防対策の重要性が示された。診断基準の変化や残存交絡の可能性が限界として挙げられる。",
-      "summary_short_ja": "カナダ・オンタリオ州の大規模コホート研究で、2002～2020年の初回脳梗塞・脳内出血患者153,415名と非脳卒中対照者を比較。脳卒中後の認知症リスクは対照群より高く、1年後のハザード比2.29から5年後は1.37に低下。5年認知症発症率は21.5%減少したが、脳卒中による過剰リスクは変わらず、予防対策の重要性が示された。診断基準の変化などの限界も指摘されている。",
-      "disease": "stroke",
-      "section": "epidemiology"
-    },
-    {
-      "source": "pubmed",
-      "pmid": "43125588",
-      "doi": "10.1212/WNL.0000000000218761",
-      "title": "Association Between Hemoglobin A1c and Triglycerides With Plasma P-Tau217 Levels in American Indian Tribal Elders.",
-      "abstract": "Plasma phosphorylated tau217 (p-tau217) is a leading blood-based biomarker for Alzheimer disease. We sought to determine how hemoglobin A1c (HbA1c) and triglycerides, which are correlated in insulin-resistant states, influence plasma p-tau217 levels in a population with a wide range of glycemic control. We conducted a community-based cross-sectional analysis of American Indian tribal elders (age 54 years or older) in Minnesota (August 2021-April 2025). Participants underwent standardized clinical and laboratory assessments including HbA1c, a lipid panel, estimated glomerular filtration rate (eGFR),  Among 179 tribal elders, the median age was 67 [IQR: 61-73] years, 70% were female, and 1.7% had dementia. Plasma p-tau217 demonstrated a positive association with HbA1c (GMR = 1.63, 95% CI 1.21-2.18 per 2-fold increase) but a paradoxical inverse association with plasma triglycerides (GMR = 0.82, 95% CI 0.74-0.90 per 2-fold increase). These relationships strengthened with mutual adjustment, with each association becoming more pronounced when both variables were included in the model. Interpreting plasma p-tau217 in community settings requires accounting for triglycerides and HbA1c. It remains uncertain whether these metabolic changes reflect altered cerebral amyloidosis. Limitations include cross-sectional design, a single community cohort, and unknown fasting-status lipid measurements.",
-      "journal": "Neurology",
-      "year": "2026",
-      "published": "2026-Dec-22",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43125588/",
-      "summary_ja": "背景：血漿中のリン酸化タウ217（p-tau217）はアルツハイマー病の有力な血液バイオマーカーであるが、インスリン抵抗性状態で関連するヘモグロビンA1c（HbA1c）とトリグリセリドがp-tau217に与える影響は不明であった。  \n方法：ミネソタ州のアメリカ先住民部族高齢者（54歳以上）179名を対象に、HbA1c、脂質パネル、推定糸球体濾過率（eGFR）などを含む標準化された臨床検査を実施し、横断的に解析した。  \n結果：中央値年齢67歳、70％が女性、認知症は1.7％であった。p-tau217はHbA1cと正の相関（2倍増加ごとにGMR=1.63）、一方でトリグリセリドとは逆相関（2倍増加ごとにGMR=0.82）を示した。両者を同時に調整すると、これらの関連はより顕著となった。  \n結論：コミュニティでのp-tau217の解釈にはHbA1cとトリグリセリドの両方を考慮する必要があるが、これらの代謝変化が脳内アミロイド症の変化を反映するかは不明である。研究は横断的かつ単一集団での実施、脂質測定の絶食状態不明などの制約がある。",
-      "summary_short_ja": "本研究は、アメリカ先住民高齢者179名を対象に、血中アルツハイマー病バイオマーカーp-tau217とHbA1cおよびトリグリセリドの関連を調査した。結果、p-tau217はHbA1cと正の相関を示す一方、トリグリセリドとは逆相関を示した。これらの代謝指標を考慮することが、地域社会でのp-tau217評価に重要であるが、因果関係や脳内アミロイド変化との関連は不明である。",
-      "disease": "dementia",
-      "section": "epidemiology"
-    }
-  ]
+  "items": []
 }
