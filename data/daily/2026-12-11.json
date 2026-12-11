@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-11",
+  "items": [
+    {
+      "source": "pubmed",
+      "pmid": "43165834",
+      "doi": "10.1212/WNL.0000000000218857",
+      "title": "Prognostic Significance of Covert Diffusion-Weighted Imaging-Positive Lesions in Cerebral Autosomal Dominant Arteriopathy With Subcortical Infarcts and Leukoencephalopathy.",
+      "abstract": "The clinical and prognostic significance of covert hyperintense lesions on diffusion-weighted imaging (DWI-positive or DWI + lesions) and their long-term implications remain poorly understood in cerebral small vessel disease, particularly alongside conventional MRI markers. We investigated whether covert DWI + lesions provide independent prognostic information beyond established MRI markers for clinical outcomes, cognitive decline, and lesion progression in cerebral autosomal dominant arteriopathy with subcortical infarcts and leukoencephalopathy (CADASIL). We analyzed data from an ongoing CADASIL cohort study in France. Associations between baseline DWI + lesions and incident stroke and disability were assessed using Cox proportional hazards models, with multivariable adjustment for age, sex,  A total of 536 patients (median age, 53 years [interquartile range, 44-61]; 53% female) were included. The median follow-up was 5.5 years, with a total of 2,374 visits. Covert DWI + lesions were present at baseline in 55 of 511 patients (11%). After multivariable adjustment, baseline DWI + lesions were not associated with first-ever stroke, recurrent stroke, or incident disability. In contrast, DWI + lesions were associated with a faster rate of cognitive decline, with between-group differences in Mini-Mental State Examination (MMSE) scores emerging at 5 years (-2.07 points; 95% CI -3.54 to -0.61;  In CADASIL, covert DWI + lesions are not associated with incident stroke or disability but are linked to accelerated cognitive decline over long-term follow-up, likely mediated by lacune accumulation. They represent transient markers of heightened disease activity and may identify patients at increased risk of long-term worsening.",
+      "journal": "Neurology",
+      "year": "2027",
+      "published": "2027-Jan",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43165834/",
+      "summary_ja": "背景：脳の小血管病変であるCADASILにおいて、拡散強調画像（DWI）で認められる無症候性高信号病変（DWI＋病変）の臨床的・予後的意義は不明であった。方法：フランスのCADASILコホート536例（中央値年齢53歳、女性53％）を対象に、DWI＋病変の有無と脳卒中発症、障害発生、認知機能低下および病変進展との関連を多変量解析で検討した。中央値追跡期間は5.5年。結果：511例中11％にDWI＋病変が認められたが、これらは初回脳卒中、再発脳卒中、障害発生とは関連しなかった。一方で、DWI＋病変は認知機能低下の加速と有意に関連し、5年後のMMSEスコアは平均2.07点低下した。結論：CADASILにおいてDWI＋病変は脳卒中や障害の発症リスクとは無関係だが、長期的には認知機能悪化の予測因子となり、ラキューナ蓄積を介した病態活動性の一過性マーカーとして有用である。",
+      "summary_short_ja": "CADASIL患者536名を5.5年間追跡した結果、無症候性のDWI陽性病変は脳卒中や障害の発症とは関連しなかったが、認知機能低下の進行速度と有意に関連した。これらの病変は一過性の疾患活動性の指標であり、ラキュンの蓄積を介して認知悪化を促進する可能性がある。したがって、DWI陽性病変は長期的な認知予後のリスク評価に有用と示唆された。",
+      "disease": "stroke",
+      "section": "prognosis"
+    },
+    {
+      "source": "pubmed",
+      "pmid": "43165832",
+      "doi": "10.1212/WNL.0000000000218882",
+      "title": "Peripheral Plasma Calcitonin Gene-Related Peptide as a Biomarker of Erenumab Response in Migraine: A Registry for Migraine Study.",
+      "abstract": "Erenumab is effective for migraine prevention by blocking the calcitonin gene-related peptide (CGRP) receptor; however, many patients do not respond, and no circulating biomarker is available for treatment selection or monitoring. We investigated whether baseline plasma CGRP predicts response to erenumab and whether longitudinal concentrations reflect clinical response. This prospective cohort study included adults with migraine and ≥4 monthly migraine days (MMDs) from the Danish Headache Center outpatient clinic. Participants received erenumab 140 mg every 4 weeks for 24 weeks, with 24 weeks' post-treatment follow-up, and completed daily paper headache diaries. Plasma CGRP was measured at baseline, week 24, and week 48, using a validated CGRP radioimmunoassay. Logistic and linear regression analyses assessed associations of baseline CGRP with the coprimary outcomes of ≥50% MMD response and absolute MMD reduction during weeks 13-24. Predictive performance and incremental value beyond clinical predictors were assessed with bootstrap internal validation. Secondary linear mixed-effects analyses evaluated between-group and longitudinal differences in plasma CGRP. Among 620 participants, the mean age was 44.1 years (SD 12.3), 90.2% were female, 29.5% had migraine with aura, and 65.0% had chronic migraine. Of 538 participants with response data, 283 (52.6%) were responders and 255 (47.4%) nonresponders. Baseline plasma CGRP was not associated with responder status (odds ratio per pmol/L 1.000, 95% CI 0.998-1.002;  Baseline plasma CGRP neither predicted nor longitudinally reflected erenumab response. Although CGRP remains a validated therapeutic target in migraine, peripheral plasma CGRP is unlikely to be clinically useful for selecting patients for erenumab or monitoring response. Independent replication using validated assays is warranted.",
+      "journal": "Neurology",
+      "year": "2027",
+      "published": "2027-Jan",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43165832/",
+      "summary_ja": "背景：エレヌマブはCGRP受容体を阻害し片頭痛予防に有効だが、反応しない患者も多く、治療選択や効果モニタリングに用いる血中バイオマーカーは存在しない。  \n方法：デンマーク頭痛センターの片頭痛患者620名（平均年齢44.1歳、90.2%女性、慢性片頭痛65%）を対象に、エレヌマブ140mgを4週間ごとに24週間投与し、その前後で血漿CGRP濃度を測定。治療効果は月間片頭痛日数（MMD）の50%以上減少および絶対減少量で評価し、ベースラインCGRPと治療反応の関連を回帰分析で検討した。  \n結果：538名の治療反応データでは52.6%が反応者だったが、ベースラインの血漿CGRPは反応の有無と関連せず（オッズ比1.000、95%CI 0.998-1.002）、治療効果の予測や経時的変化も示さなかった。  \n結論：末梢血漿CGRPはエレヌマブの治療反応を予測・反映するバイオマーカーとしては有用でない。CGRPは治療標的として有効だが、患者選択や効果モニタリングには別の指標が必要であり、独立した検証が求められる。",
+      "summary_short_ja": "エレヌマブはCGRP受容体を阻害し片頭痛予防に有効だが、反応しない患者も多く、治療選択や効果判定のための血中バイオマーカーは存在しない。本研究は片頭痛患者620名を対象に、治療前後の血漿CGRP濃度とエレヌマブ反応性を検討したが、基準値CGRPは治療効果の予測や経時的変化と関連しなかった。従って、末梢血CGRPは臨床的に有用なバイオマーカーとは言えず、さらなる検証が必要である。",
+      "disease": "migraine",
+      "section": "treatment"
+    }
+  ]
+}
