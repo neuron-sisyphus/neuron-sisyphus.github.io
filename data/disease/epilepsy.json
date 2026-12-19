@@ -3,6 +3,21 @@
   "items": [
     {
       "source": "pubmed",
+      "pmid": "43204790",
+      "doi": "10.1212/WNL.0000000000218915",
+      "title": "Clinical Reasoning: A 14-Year-Old Male Patient Presenting With Subacute Ataxia and Seizures.",
+      "abstract": "Subacute onset of progressive ataxia and seizures in pediatric patients require diligent histories, a broad differential, and appropriate imaging. We report a 14-year-old male with Angelman syndrome, duplication of 1q21.1q21.2, and epilepsy who presented with breakthrough seizures after a febrile illness followed by 1 month of gradual worsening of baseline gait imbalance. Neurologic examination revealed lower extremity hyperreflexia, significant ataxia, and irritability greater than his baseline. Brain and spinal cord MRI with and without contrast were notable for too numerous to count small foci of enhancement with associated larger foci of T2/FLAIR signal abnormality throughout cerebral and cerebellar hemispheres and spinal cord. Initial CSF findings were notable for mild pleocytosis with 21 white blood cells/mcL, 87% lymphocytes, and elevated oligoclonal bands. Initial infectious testing was reassuring. He was initially treated with high-dose IV methylprednisolone with oral taper with some reported improvement in gait imbalance. After 8 weeks, repeat imaging showed progression of multifocal T2/FLAIR hyperintense lesions and contrast enhancing innumerable punctate foci prompting the clinical team to reevaluate the differential. In the face of diagnostic uncertainty, this case highlights the usefulness of a stepwise diagnostic approach, while maintaining an open differential to diagnose a rare disease process in a medically complex pediatric patient.",
+      "journal": "Neurology",
+      "year": "2027",
+      "published": "2027-Feb-09",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43204790/",
+      "summary_ja": "背景：小児における亜急性発症の進行性運動失調と発作は、詳細な病歴聴取、多岐にわたる鑑別診断、適切な画像検査が必要である。  \n方法：Angelman症候群、1q21.1q21.2重複症、てんかんを有する14歳男性が、発熱性疾患後のてんかん発作増悪と1か月間の歩行不安定の悪化を主訴に来院。神経学的検査で下肢の腱反射亢進、著明な運動失調、基礎状態よりも強い易怒性を認めた。脳・脊髄MRIでは多数の造影効果を伴う病変が散在し、髄液検査では軽度の細胞増加とオリゴクローナルバンド陽性を示した。感染症検査は陰性。  \n結果：高用量メチルプレドニゾロン静注と経口漸減療法により歩行不安定は一部改善したが、8週間後の再検査で病変の進行が認められた。  \n結論：診断が困難な症例においても段階的な診断アプローチと幅広い鑑別診断を維持することが、複雑な小児患者の稀な疾患診断に有用であることを示した。",
+      "summary_short_ja": "14歳男性で、Angelman症候群と1q21.1q21.2重複症、てんかんの既往がある患者が、発熱後のてんかん発作増悪と1か月間の歩行不安定悪化を呈した。神経学的検査で下肢の腱反射亢進と著明な運動失調を認め、MRIでは脳・小脳・脊髄に多数の造影病変とT2/FLAIR高信号病変が見られた。髄液検査は軽度の細胞増加とオリゴクローナルバンド陽性。高用量ステロイド治療後一時的改善も、8週後に病変進行を認め診断再検討を要した。段階的診断アプローチの重要性を示す症例である。",
+      "disease": "epilepsy",
+      "section": "diagnosis"
+    },
+    {
+      "source": "pubmed",
       "pmid": "43038493",
       "doi": "10.1212/WNL.0000000000218737",
       "title": "Frequency-Specific Thalamocortical Network Dynamics During Focal Seizures in Humans.",

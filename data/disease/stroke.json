@@ -3,6 +3,21 @@
   "items": [
     {
       "source": "pubmed",
+      "pmid": "43204811",
+      "doi": "10.1212/WNL.0000000000218894",
+      "title": "Endovascular Thrombectomy vs Medical Management for Acute Vertebrobasilar Tandem Artery Lesions.",
+      "abstract": "Vertebrobasilar tandem lesions (VBTLs) are a distinct, understudied subtype of posterior circulation stroke with high disability and mortality. Although endovascular thrombectomy (EVT) is established for isolated vertebrobasilar occlusion, its effectiveness relative to medical management (MM) in VBTLs remains unclear. We compared 90-day functional outcomes of EVT vs MM in patients with acute VBTLs. In this prospective multicenter registry at 47 Chinese centers (October 2023-November 2025), we identified consecutive adults (≥18 years) with acute ischemic stroke due to VBTLs, defined as occlusion of the intracranial vertebral artery (V4) or basilar artery with tandem steno-occlusive lesion (>70%) of the extracranial vertebral artery (V1-V3), with baseline National Institutes of Health Stroke Scale (NIHSS) ≥6, posterior circulation acute stroke prognosis early CT score ≥6, and available 90-day modified Rankin Scale (mRS). Patients were classified into EVT or MM groups. The primary outcome was mRS 0-3 at 90 days. Associations were estimated with unadjusted and multivariable logistic regression, inverse probability of treatment weighting (IPTW), and 1:1 propensity score matching (PSM), with prespecified subgroup analyses. Among 639 patients (EVT n = 435; MM n = 204; median [IQR] age 67 [58-74] years; 20.6% female), mRS 0-3 was achieved by 187 of 435 (43.0%) EVT and 35 of 204 (17.2%) MM patients. EVT was associated with higher odds of mRS 0-3 across all approaches (adjusted OR 9.19, 95% CI 5.14-16.41; IPTW OR 6.38, 95% CI 3.43-11.86; PSM OR 5.26, 95% CI 2.86-9.68), with lower 90-day mortality (adjusted OR 0.17, 95% CI 0.11-0.29) and more frequent symptomatic intracranial hemorrhage (15.3% vs 2.5%; adjusted OR 6.06, 95% CI 2.14-17.12). Baseline severity modified the association ( In acute VBTLs, EVT was associated with better 90-day functional outcomes and lower mortality than MM despite more frequent hemorrhage. The magnitude of these associations should not be read as a causal effect: The observational design, confounding by indication, and the near-absence of favorable outcomes among more severely affected MM patients all inflate the estimates, and no benefit was demonstrable below NIHSS 10. Randomized data are needed to confirm these results. The study was registered with the Chinese Clinical Trial Registry (ChiCTR2300076130). This study provides Class II evidence that in adults with acute stroke because of vertebrobasilar tandem lesions, endovascular thrombectomy is associated with better 90-day functional outcomes compared with medical management alone. The Class II designation reflects the observational study design and successful application of propensity score matching to mitigate confounding.",
+      "journal": "Neurology",
+      "year": "2027",
+      "published": "2027-Jan-12",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43204811/",
+      "summary_ja": "背景：椎骨脳底動脈連続病変（VBTLs）は後循環脳卒中の一種で、障害度や死亡率が高いが十分に研究されていない。血管内血栓除去術（EVT）は単独の椎骨脳底動脈閉塞に有効とされるが、VBTLsに対する効果は不明である。  \n方法：中国47施設の前向き多施設登録研究で、急性VBTLsによる脳梗塞患者639例（EVT群435例、内科治療群204例）を対象に、90日後の機能的予後（修正Rankinスケール0-3）を比較した。解析には多変量ロジスティック回帰、逆確率重み付け、傾向スコアマッチングを用いた。  \n結果：EVT群の43.0%が良好な機能的予後を示し、内科治療群の17.2%を大きく上回った（調整後オッズ比9.19）。90日死亡率はEVT群で有意に低く（調整後オッズ比0.17）、一方で症候性頭蓋内出血はEVT群で多かった（15.3% vs 2.5%）。重症度が効果に影響し、NIHSS 10未満では有意な利益は認められなかった。  \n結論：急性VBTLs患者において、EVTは内科治療に比べて90日後の機能的予後改善と死亡率低下に関連するが、出血リスクは増加する。観察研究のため因果関係は断定できず、無作為化試験による検証が必要である。",
+      "summary_short_ja": "本研究は、急性椎骨脳底動脈連続病変（VBTLs）患者における血管内血栓除去術（EVT）と内科的治療（MM）の90日後の機能的転帰を比較した。639例の多施設前向き登録で、EVT群はMM群よりもmRS 0-3の良好転帰率が有意に高く（43.0%対17.2%）、死亡率も低かったが、出血合併症は多かった。重症度が効果に影響し、NIHSS 10未満では利益が示されなかった。無作為化試験による検証が必要である。",
+      "disease": "stroke",
+      "section": "treatment"
+    },
+    {
+      "source": "pubmed",
       "pmid": "43165834",
       "doi": "10.1212/WNL.0000000000218857",
       "title": "Prognostic Significance of Covert Diffusion-Weighted Imaging-Positive Lesions in Cerebral Autosomal Dominant Arteriopathy With Subcortical Infarcts and Leukoencephalopathy.",

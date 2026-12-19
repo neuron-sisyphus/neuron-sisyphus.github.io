@@ -3,6 +3,21 @@
   "items": [
     {
       "source": "pubmed",
+      "pmid": "43204813",
+      "doi": "10.1212/WNL.0000000000218856",
+      "title": "Repurposing GLP-1-Based Therapies for Idiopathic Intracranial Hypertension.",
+      "abstract": "Idiopathic intracranial hypertension (IIH) is a disorder of sustained, pathologically elevated intracranial pressure (ICP) without an identifiable structural, infectious, inflammatory, hydrocephalic, or venous thrombotic cause, occurring predominantly in women with obesity and characterized by papilledema, disabling headache, visual morbidity, venous sinus abnormalities, and cardiometabolic risk. This narrative review evaluates the biological rationale, clinical evidence, safety considerations, and research priorities for glucagon-like peptide-1 (GLP-1) receptor agonists and dual glucose-dependent insulinotropic polypeptide (GIP)/GLP-1 receptor agonists in IIH. Experimental studies indicate that GLP-1 receptor agonism can modify choroid plexus-CSF physiology, blood-brain barrier integrity, cerebral edema, neuroinflammation, and glymphatic function. In humans, the strongest direct evidence comes from a phase 2 randomized controlled trial in active IIH, in which exenatide significantly reduced ICP at 24 hours; the 2.5-hour and 12-week point estimates were directionally similar, but their 95% CIs included the null. In this trial, ICP lowering was observed before substantial weight loss had occurred. Observational studies and electronic health record cohorts suggest that semaglutide, liraglutide, and tirzepatide are associated with weight loss, reduced headache burden, lower papilledema and visual-disturbance outcomes, reduced acetazolamide exposure, and fewer CSF diversion or venous-stenting procedures. Although these findings remain limited by open-label design, nonrandomized allocation, administrative coding, incomplete weight trajectories, sparse serial ICP or CSF opening pressure measurement data, and short follow-up, pooled meta-analytic evidence supports a directionally consistent signal across papilledema, visual outcomes, headache burden, and treatment-escalation end points. Current expert consensus endorses GLP-1 receptor agonists as a therapeutic option for weight management in IIH, particularly when immediate weight loss is warranted, while cautioning that treatment cessation is likely associated with weight regain and that GLP-1 receptor agonist therapy should thus be considered a long-term intervention. GLP-1-based therapies represent a biologically plausible adjunctive strategy in IIH, particularly when obesity, recent weight gain, diabetes, obstructive sleep apnea, cardiometabolic risk factors, or intolerance of standard therapies are present. Well-designed, adequately powered randomized controlled clinical trials should separate weight-mediated disease modification from direct ICP effects in IIH.",
+      "journal": "Neurology",
+      "year": "2027",
+      "published": "2027-Jan-12",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43204813/",
+      "summary_ja": "背景：特発性頭蓋内圧亢進症（IIH）は、明確な原因がなく持続的に頭蓋内圧が高い疾患で、主に肥満女性に発症し、視神経乳頭浮腫や頭痛、視覚障害を伴う。方法：本レビューは、GLP-1受容体作動薬およびGIP/GLP-1受容体作動薬のIIHに対する生物学的根拠、臨床エビデンス、安全性、研究課題を評価した。結果：実験的研究ではGLP-1受容体作動薬が脈絡叢の脳脊髄液生成、血液脳関門、脳浮腫、神経炎症、グリンパティック機能に影響を与えることが示された。ヒトの第2相RCTでは、エキセナチドが24時間で有意に頭蓋内圧を低下させ、体重減少前に効果が認められた。観察研究ではセマグルチド等が体重減少、頭痛軽減、視覚障害改善に関連し、治療介入の減少も示唆された。結論：GLP-1受容体作動薬はIIHの体重管理に有望な治療選択肢であり、特に肥満や代謝リスクを伴う症例に適する。長期的介入としての継続が推奨され、今後は体重減少による効果と直接的な頭蓋内圧低下効果を区別するための大規模RCTが必要である。",
+      "summary_short_ja": "特発性頭蓋内圧亢進症（IIH）は主に肥満女性に発症し、視神経乳頭浮腫や頭痛を伴う。GLP-1受容体作動薬は脳脊髄液動態や神経炎症を改善し、IIHの頭蓋内圧を短期間で低下させる可能性が示された。観察研究では体重減少や症状改善も報告されているが、無作為化試験は限られる。専門家は体重管理を目的とした長期治療としてのGLP-1療法を支持し、さらなる大規模試験が必要とされる。",
+      "disease": "idiopathic_intracranial_hypertension",
+      "section": "treatment"
+    },
+    {
+      "source": "pubmed",
       "pmid": "43056663",
       "doi": "10.1212/WNL.0000000000218770",
       "title": "Risk of Idiopathic Intracranial Hypertension Following Anemia in Young Adults: A Retrospective Cohort TriNetX Database Study.",
